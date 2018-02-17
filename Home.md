@@ -2,12 +2,12 @@
 Toolbox is a class. At the beginning, toolbox contains clone() method, which duplicate any element that passed as argument by the function copy.deepcopy(). Also a map() method is initially contained, which applies the function given as first argument to every items of the iterables given as next arguments.
 More functions can be added by register() method.
 
-`def func(a,b,c = 3):`
+`def func(a,b,c = 3):` c = 3 is default value and can be overwrite latter.
 
 `print a,b,c`
 
-`tools = Toolbox()`
+`tools = Toolbox()` Create a Toolbox named tools.
 
-`tools.register("myFunc",func,2,c = 4)`
+`tools.register("myFunc",func,2,c = 4)` Add a function named myFunc, to the toolbox named tools, the manipulating function is determined by 'func' which is predefined.
 
 `tools.myFunc(3)`
