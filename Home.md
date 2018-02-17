@@ -1,0 +1,2 @@
+# Toolbox
+Toolbox is a class. At the beginning, toolbox contains clone() method, which duplicate any element that passed as argument by the function copy.deepcopy(). Also a map() method is initially contained applies the function given as first argument to every items of the iterables given as next arguments.
